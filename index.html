@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tornyx Weather Dashboard: a beautiful, free dashboard for your weather station</title>
+<meta name="description" content="Tornyx is a free, open-source weather dashboard for your personal weather station. Live animated sky, radar, records, trends and NOAA reports, on a wall display, your phone or the web. Works with Ambient Weather, Ecowitt, Davis, Tempest and more.">
+<meta name="theme-color" content="#0c1c35">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tornyx Weather Dashboard">
+<meta property="og:description" content="A beautiful, free dashboard for your personal weather station. Wall display, phone, desktop or the web.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Tornyx home">
+    <img src="img/logo.svg" alt="" width="34" height="34">
+    <span>Tornyx</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#features">Features</a>
+    <a href="#stations">Stations</a>
+    <a href="#cumulus">From Cumulus</a>
+    <a href="#run">Ways to run</a>
+    <a href="https://github.com/metman2013/Tornyx" class="gh">GitHub</a>
+    <a href="#download" class="btn small">Download</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Tornyx Weather Dashboard</p>
+    <h1>Your weather station,<br><span class="glow">beautifully live.</span></h1>
+    <p class="lead">A free, open-source dashboard for your personal weather station.
+      Current conditions over a live animated sky, radar, alerts, and every
+      record your station has ever kept. Made for a wall display, your phone
+      and the web.</p>
+    <div class="cta">
+      <a class="btn" href="#download">Download free</a>
+      <a class="btn ghost" href="https://tornyx.kd2yfy.net/">See a live station →</a>
+    </div>
+    <p class="fine"><span id="ver">Latest release</span> · Windows, Mac, Linux, Android, Docker · MIT licence</p>
+  </div>
+  <figure class="hero-shot">
+    <img src="img/now.webp" width="1800" height="1290" alt="The Tornyx dashboard: temperature with a 24-hour graph, a wind compass, humidity, pressure, rain, sun and UV, indoor conditions and air quality over a night sky with the moon">
+  </figure>
+</section>
+
+<section class="works-with" id="stations" aria-label="Supported stations">
+  <p>Works with</p>
+  <ul>
+    <li>Ambient Weather</li><li>Ecowitt &amp; Fine Offset</li><li>Davis Vantage Pro2 &amp; Vue</li>
+    <li>WeatherLink</li><li>WeatherFlow Tempest</li><li>Weather Underground</li>
+    <li>WeeWX &amp; Meteobridge uploads</li><li>No station at all</li>
+  </ul>
+</section>
+
+<section class="section" id="features">
+  <h2>Everything your station knows, at a glance</h2>
+  <p class="sub">No accounts, no subscriptions, no keys for radar, maps or forecasts.</p>
+  <div class="features">
+    <article><div class="ic">☁︎</div><h3>A sky that matches outside</h3>
+      <p>The background is the weather right now: the sun and moon where they really are, stars, drifting clouds, rain, snow, fog and lightning. Or your own photos.</p></article>
+    <article><div class="ic">◎</div><h3>Radar and NWS alerts</h3>
+      <p>Animated radar from RainViewer worldwide or NOAA NEXRAD in the US, plus National Weather Service alerts and the forecast.</p></article>
+    <article><div class="ic">↗</div><h3>A forecast from your own station</h3>
+      <p>A short outlook worked out from your pressure trend, wind and humidity, the way a Davis console does it: <em>“Mostly cloudy and cooler. Precipitation likely.”</em></p></article>
+    <article><div class="ic">▤</div><h3>Records, trends and history</h3>
+      <p>Every day is kept for good. Browse months and years, all-time and monthly records, and trends over 30 days to all time. Past days are filled in from your station's archive.</p></article>
+    <article><div class="ic">≡</div><h3>NOAA reports</h3>
+      <p>The classic monthly and yearly climatological summaries, in the same layout and file names Cumulus and WeatherLink use. View or download them from the dashboard.</p></article>
+    <article><div class="ic">▶</div><h3>Live camera and webcam</h3>
+      <p>Show a YouTube live stream, a webcam picture that refreshes every minute, or both, each in its own card.</p></article>
+    <article><div class="ic">⇪</div><h3>Share it on the internet</h3>
+      <p>The desktop app publishes your dashboard itself through a free Cloudflare Tunnel. No web host, no FTP, no port forwarding.</p></article>
+    <article><div class="ic">⚙</div><h3>Set up from a browser</h3>
+      <p>A settings page for your station, keys, display and cameras that only opens from your home network. Nothing to edit by hand.</p></article>
+    <article><div class="ic">▢</div><h3>Built for wall displays</h3>
+      <p>Kiosk mode, full screen, °F/°C, and a layout that reads from across the room and fits a phone in your pocket.</p></article>
+  </div>
+</section>
+
+<section class="section gallery" aria-label="Screenshots">
+  <h2>Look around</h2>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-shot="records">Records</button>
+    <button role="tab" aria-selected="false" data-shot="trends">Trends</button>
+    <button role="tab" aria-selected="false" data-shot="month">Month</button>
+    <button role="tab" aria-selected="false" data-shot="noaa">NOAA report</button>
+  </div>
+  <div class="gallery-row">
+    <figure class="shot wide"><img id="shot" src="img/records.webp" width="1800" height="1290" loading="lazy" alt="Records view: all-time temperature, rain, wind, humidity and pressure records with their dates"></figure>
+    <figure class="shot phone"><img src="img/phone.webp" width="1082" height="2202" loading="lazy" alt="Tornyx on a phone: temperature and wind compass"></figure>
+  </div>
+  <p class="fine center">Screenshots use Tornyx's built-in demo data.</p>
+</section>
+
+<section class="section split" id="cumulus">
+  <div>
+    <p class="eyebrow">Coming from Cumulus?</p>
+    <h2>One program, like you're used to. Just cleaner.</h2>
+    <p>The Windows app is the whole thing in one program: it reads your station, keeps the history and records, shows the dashboard and puts it on the internet. Install it on the station PC and tick <em>Start when I sign in</em>.</p>
+  </div>
+  <ul class="checks">
+    <li><strong>Bring your history.</strong> Import Cumulus's <code>dayfile.txt</code> and monthly logs, units and all. Cumulus's files aren't changed.</li>
+    <li><strong>Davis logger, read directly.</strong> USB, serial or WeatherLink IP, like Cumulus does, with the last day filled in from the logger.</li>
+    <li><strong>NOAA reports carry on</strong> with the same file names: <code>NOAAMO1226.txt</code>, <code>NOAAYR2026.txt</code>.</li>
+    <li><strong>A public site without uploads.</strong> A quick link to try, or your own address with a free Cloudflare account.</li>
+  </ul>
+</section>
+
+<section class="section" id="run">
+  <h2>Run it your way</h2>
+  <p class="sub">The same dashboard everywhere. Pick what suits your setup.</p>
+  <div class="ways">
+    <a class="way" href="https://github.com/metman2013/Tornyx/blob/main/docs/install-desktop.md"><h3>Desktop app</h3><p>Windows, Mac or Linux. Everything in one program, with a tray icon and automatic updates.</p><span>Desktop guide →</span></a>
+    <a class="way" href="https://github.com/metman2013/Tornyx/blob/main/docs/install-android.md"><h3>Android app</h3><p>Connects to your Tornyx server or reads your station on its own, wherever you are.</p><span>Android guide →</span></a>
+    <a class="way" href="https://github.com/metman2013/Tornyx/blob/main/docs/install-docker.md"><h3>Docker &amp; Portainer</h3><p>On a home server or NAS. One container, live every 30 seconds.</p><span>Docker guide →</span></a>
+    <a class="way" href="https://github.com/metman2013/Tornyx/blob/main/docs/install-vm.md"><h3>Linux server or Pi</h3><p>Proxmox, LXC, a VM or a Raspberry Pi, with a one-line installer.</p><span>Server guide →</span></a>
+    <a class="way" href="https://github.com/metman2013/Tornyx/blob/main/docs/install-github-pages.md"><h3>GitHub Pages</h3><p>A free public site on your own domain, from snapshots or live from your server.</p><span>Pages guide →</span></a>
+    <a class="way" href="https://github.com/metman2013/Tornyx/blob/main/docs/live-data-cloudflare-tunnel.md"><h3>Live on the internet</h3><p>Show your home server's live data to the world safely through a Cloudflare Tunnel.</p><span>Tunnel guide →</span></a>
+  </div>
+</section>
+
+<section class="section download" id="download">
+  <h2>Download Tornyx</h2>
+  <p class="sub">Free and open source. <span id="ver2">The newest release is on GitHub.</span></p>
+  <div class="dl">
+    <a class="dl-btn" data-asset="win-x64.exe" href="https://github.com/metman2013/Tornyx/releases/latest"><strong>Windows</strong><span>Installer</span></a>
+    <a class="dl-btn" data-asset="portable.exe" href="https://github.com/metman2013/Tornyx/releases/latest"><strong>Windows</strong><span>Portable, no install</span></a>
+    <a class="dl-btn" data-asset="mac-arm64.dmg" href="https://github.com/metman2013/Tornyx/releases/latest"><strong>Mac</strong><span>Apple silicon</span></a>
+    <a class="dl-btn" data-asset="linux-x86_64.AppImage" href="https://github.com/metman2013/Tornyx/releases/latest"><strong>Linux</strong><span>AppImage</span></a>
+    <a class="dl-btn" data-asset="android.apk" href="https://github.com/metman2013/Tornyx/releases/latest"><strong>Android</strong><span>APK</span></a>
+  </div>
+  <div class="docker">
+    <span>Docker</span>
+    <code id="docker-cmd">docker run -d --name tornyx --restart unless-stopped -p 8080:8080 -v tornyx-data:/data ghcr.io/metman2013/tornyx:latest</code>
+    <button type="button" id="copy" aria-label="Copy the Docker command">Copy</button>
+  </div>
+  <p class="fine center">New to it? The <a href="https://github.com/metman2013/Tornyx#first-time-setup">first-time setup</a> takes a few minutes. All releases and notes: <a href="https://github.com/metman2013/Tornyx/releases">GitHub Releases</a>.</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="brand"><img src="img/logo.svg" alt="" width="26" height="26"><span>Tornyx Weather Dashboard</span></div>
+  <p>Open source under the MIT licence · <a href="https://github.com/metman2013/Tornyx">Source on GitHub</a> · <a href="https://github.com/metman2013/Tornyx/issues">Report an issue</a></p>
+  <p class="fine">Radar by RainViewer and the Iowa Environmental Mesonet. Forecasts and alerts from the National Weather Service. Tornyx isn't affiliated with any station maker.</p>
+</footer>
+
+<script src="site.js" defer></script>
+</body>
+</html>
