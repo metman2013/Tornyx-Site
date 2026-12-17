@@ -1,0 +1,13 @@
+;; DNS records for the Tornyx website on GitHub Pages.
+;; Import in Cloudflare: your domain -> DNS -> Records -> Import and Export -> Import.
+;; Untick "Proxy imported DNS records" (these must stay grey, DNS only).
+;; If your domain isn't tornyx.org, replace every "tornyx.org." below with yours (keep the dot at the end).
+tornyx.org.	1	IN	A	185.199.108.153 ; cf_tags=cf-proxied:false
+tornyx.org.	1	IN	A	185.199.109.153 ; cf_tags=cf-proxied:false
+tornyx.org.	1	IN	A	185.199.110.153 ; cf_tags=cf-proxied:false
+tornyx.org.	1	IN	A	185.199.111.153 ; cf_tags=cf-proxied:false
+tornyx.org.	1	IN	AAAA	2606:50c0:8000::153 ; cf_tags=cf-proxied:false
+tornyx.org.	1	IN	AAAA	2606:50c0:8001::153 ; cf_tags=cf-proxied:false
+tornyx.org.	1	IN	AAAA	2606:50c0:8002::153 ; cf_tags=cf-proxied:false
+tornyx.org.	1	IN	AAAA	2606:50c0:8003::153 ; cf_tags=cf-proxied:false
+www.tornyx.org.	1	IN	CNAME	metman2013.github.io. ; cf_tags=cf-proxied:false
