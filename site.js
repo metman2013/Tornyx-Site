@@ -10,7 +10,7 @@
       document.getElementById('ver').textContent = `Version ${v}`;
       document.getElementById('ver2').textContent = `Version ${v}, released ${new Date(rel.published_at).toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' })}.`;
     }
-    for (const a of document.querySelectorAll('.dl-btn[data-asset]')) {
+    for (const a of document.querySelectorAll('a[data-asset]')) {
       const asset = (rel.assets || []).find((x) => x.name.endsWith(a.dataset.asset));
       if (asset) a.href = asset.browser_download_url;
     }

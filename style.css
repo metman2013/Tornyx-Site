@@ -133,6 +133,13 @@ h1 { font-size: clamp(2.3rem, 5.2vw, 3.9rem); font-weight: 750; }
 }
 .dl-btn:hover { text-decoration: none; border-color: var(--cyan); background: rgba(34, 211, 238, .08); }
 .dl-btn span { color: var(--muted); font-size: .85rem; }
+.pkgs { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.pkgs > span { color: var(--muted); font-size: .85rem; font-weight: 600; margin-right: 4px; }
+.pkg { color: var(--text); font-size: .88rem; padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); }
+.pkg strong { color: var(--sky); margin-right: 4px; }
+.pkg:hover { text-decoration: none; border-color: var(--cyan); background: rgba(34, 211, 238, .08); }
+.pkg-help { font-size: .85rem; margin-left: auto; }
+@media (max-width: 620px) { .pkgs > span { width: 100%; } .pkg-help { margin-left: 0; } }
 .docker {
   margin: 18px 0 10px; display: flex; align-items: center; gap: 12px; padding: 12px 14px;
   border: 1px solid var(--line); border-radius: var(--radius); background: rgba(0, 0, 0, .25);
