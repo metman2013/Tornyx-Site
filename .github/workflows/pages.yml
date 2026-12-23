@@ -1,10 +1,14 @@
-# Publishes the site to GitHub Pages on every push to main.
+# Publishes the site to GitHub Pages on every push to main, and every 15 minutes
+# to refresh the live demo station at /demo/ (Tornyx's built-in demo data: no
+# real station, no keys).
 # One-time setup: Settings → Pages → Build and deployment → Source: GitHub Actions.
 name: Pages
 
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -27,9 +31,32 @@ jobs:
       - name: Collect the site files
         run: |
           mkdir _site
-          cp index.html style.css site.js _site/
-          cp -r img _site/
+          cp ./*.html style.css site.js _site/
+          cp -r img tv _site/
           [ -f CNAME ] && cp CNAME _site/ || true
+
+      # The demo station: the latest Tornyx release's dashboard with fresh
+      # demo data, at tornyx.org/demo/ (also used by the Roku app's
+      # "Show an example station").
+      - name: Find the latest Tornyx release
+        id: tornyx
+        run: echo "tag=$(gh api repos/metman2013/Tornyx/releases/latest --jq .tag_name)" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@v4
+        with:
+          repository: metman2013/Tornyx
+          ref: ${{ steps.tornyx.outputs.tag }}
+          path: tornyx
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build the demo station
+        run: |
+          cp -r tornyx/web _site/demo
+          rm -rf _site/demo/api _site/demo/env.js
+          node tornyx/scripts/snapshot.js _site/demo
+          ls _site/demo/api
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
       - id: deployment
