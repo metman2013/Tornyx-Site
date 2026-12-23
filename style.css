@@ -175,3 +175,6 @@ h1 { font-size: clamp(2.3rem, 5.2vw, 3.9rem); font-weight: 750; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .way, #shot { transition: none; } }
 @media (max-width: 620px) { .dl-btn:last-child { grid-column: span 2; } }
+
+/* A clear focus ring for keyboard users (WCAG 2.4.7) */
+:focus-visible { outline: 3px solid #67e8f9; outline-offset: 2px; border-radius: 6px; }

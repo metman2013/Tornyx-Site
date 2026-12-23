@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility · Tornyx Weather Dashboard</title>
+<meta name="description" content="How Tornyx works with screen readers, keyboards and other assistive technology, and how to report a problem.">
+<meta name="theme-color" content="#0c1c35">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://tornyx.org/accessibility.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="/" aria-label="Tornyx home">
+    <img src="img/logo.svg" alt="" width="34" height="34">
+    <span>Tornyx</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="https://github.com/metman2013/Tornyx" class="gh">GitHub</a>
+    <a href="/#download" class="btn small">Download</a>
+  </nav>
+</header>
+
+<main class="section legal">
+  <h1>Accessibility</h1>
+  <p class="sub">For the Tornyx dashboard, TV screen, apps and this website. Last updated December 23, 2026.</p>
+
+  <h2>Our goal</h2>
+  <p>Everyone should be able to check their weather. Tornyx aims to meet the
+    <a href="https://www.w3.org/TR/WCAG21/">Web Content Accessibility Guidelines (WCAG) 2.1, level AA</a>,
+    the standard referenced by the Americans with Disabilities Act (ADA) and similar laws.</p>
+
+  <h2>What we do</h2>
+  <ul>
+    <li><strong>Keyboard:</strong> everything on the dashboard and settings pages works with a
+      keyboard, with a clearly visible focus ring and a "Skip to the weather" link first.</li>
+    <li><strong>Screen readers:</strong> pages use proper headings, landmarks and labels. Charts
+      have a text version (low, high and latest values), buttons say what they do and what state
+      they're in, and weather alerts are announced.</li>
+    <li><strong>Colour and contrast:</strong> text meets WCAG AA contrast, and links in text are
+      underlined, not shown by colour alone.</li>
+    <li><strong>Motion:</strong> if your device is set to reduce motion, the animated sky stays
+      still and the radar starts paused. The radar always has a pause button, and the sky can be
+      changed to a plain background with the Background button. Storm lightning flashes far less
+      often than three times a second.</li>
+    <li><strong>Zoom and small screens:</strong> the dashboard reflows down to 320 pixels wide and
+      works at 200% zoom without scrolling sideways.</li>
+    <li><strong>Apps:</strong> the Android and desktop apps show the same pages, so they work with
+      TalkBack, Windows Narrator, VoiceOver and Orca. The Roku app's menus are Roku's standard
+      dialogs, which Roku's Audio Guide reads aloud.</li>
+  </ul>
+
+  <h2>How we check</h2>
+  <p>Each page is tested with the axe accessibility checker against WCAG 2.0, 2.1 and 2.2 A and
+    AA rules, and by hand for keyboard use, focus, zoom, reflow and reduced motion.</p>
+
+  <h2>Known limits</h2>
+  <ul>
+    <li>The radar map is a picture; the alert banner, forecast and readings give the same
+      information as text.</li>
+    <li>A YouTube live camera is played by YouTube's own player.</li>
+    <li>The TV screen is designed for a TV remote, not a mouse.</li>
+  </ul>
+
+  <h2>Report a problem</h2>
+  <p>If something is hard to use, please tell us: open an issue on
+    <a href="https://github.com/metman2013/Tornyx/issues">GitHub</a> and say which page and what
+    happened. We aim to reply within a week.</p>
+</main>
+
+<footer class="foot">
+  <div class="brand"><img src="img/logo.svg" alt="" width="26" height="26"><span>Tornyx Weather Dashboard</span></div>
+  <p>Open source under the MIT licence · <a href="https://github.com/metman2013/Tornyx">Source on GitHub</a> · <a href="/privacy.html">Privacy</a> · <a href="/accessibility.html">Accessibility</a></p>
+</footer>
+</body>
+</html>
